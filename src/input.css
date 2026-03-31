@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { font-family: 'aeonik', 'Inter', sans-serif; }
+
+@layer components {
+  /* Article typography */
+  .article-body p { @apply text-[17px] leading-[1.8] mb-6 text-main-100/90; }
+  .article-body h2 { @apply text-[28px] md:text-[34px] font-bold leading-tight text-main-200 mb-4 mt-10; letter-spacing: -0.03em; }
+  .article-body h3 { @apply text-[22px] md:text-[26px] font-bold leading-tight text-main-200 mb-3 mt-8; letter-spacing: -0.02em; }
+  .article-body blockquote { @apply border-l-4 border-secondary-400 pl-6 py-2 my-8 italic text-main-100/80 text-[18px]; }
+  .article-body ul { @apply mb-6 space-y-2; }
+  .article-body ul li { @apply text-[17px] leading-[1.8] text-main-100/90 pl-6 relative; }
+  .article-body ul li::before { content: ''; @apply absolute left-0 top-[12px] w-2 h-2 rounded-full bg-secondary-400; }
+
+  /* CTA box */
+  .cta-box { @apply bg-gradient-to-br from-secondary-100 to-secondary-200 rounded-2xl p-8 md:p-10 text-center my-10; }
+  .cta-button { @apply inline-flex items-center justify-center px-10 py-4 bg-main-200 text-bw-100 font-bold text-[18px] rounded-full transition-all hover:bg-main-300 hover:scale-105 shadow-lg shadow-main-200/20; }
+  .cta-button-sm { @apply inline-flex items-center justify-center w-full px-6 py-3.5 bg-main-200 text-bw-100 font-bold text-[15px] rounded-full transition-all hover:bg-main-300 hover:scale-[1.02] shadow-lg shadow-main-200/20; }
+
+  /* Image styling */
+  .article-img { @apply rounded-2xl overflow-hidden my-8 shadow-lg bg-main-100; }
+  .article-img img { @apply w-full h-auto object-cover; }
+
+  /* Badge */
+  .discount-badge { @apply inline-flex items-center gap-1.5 bg-success-200 text-white text-[13px] font-bold px-3 py-1 rounded-full; }
+
+  /* Progress reading bar */
+  .reading-progress { @apply fixed top-0 left-0 h-[3px] bg-gradient-to-r from-secondary-400 to-secondary-500 z-50 transition-all duration-150; }
+
+  /* Sidebar */
+  .sidebar-card { @apply bg-bw-100 rounded-2xl border border-bw-300/50 p-5 shadow-sm; }
+  .testimonial-card { @apply p-4 rounded-xl bg-bw-200/50 border border-bw-300/30; }
+  .star { @apply text-warning-200; }
+}
